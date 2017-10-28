@@ -1,6 +1,6 @@
 # Debug Mode
 To enable debug mode add the following lines to your configuration.yaml:
-```
+```YAML
 logger:
   default: info
   logs:
