@@ -12,9 +12,10 @@ logger:
 # Device Specs
 In case your device or a particular feature is not supported you may get asked to provide the output of the following requests:
 ```
-http://<deviceIp>/YamahaExtendedControl/v1/system/getLocationInfo
 http://<deviceIp>/YamahaExtendedControl/v1/system/getDeviceInfo
 http://<deviceIp>/YamahaExtendedControl/v1/system/getFeatures
+http://<deviceIp>/YamahaExtendedControl/v1/system/getLocationInfo
+http://<deviceIp>/YamahaExtendedControl/v1/system/getNetworkStatus
 http://<deviceIp>/YamahaExtendedControl/v1/<zone>/getStatus
 http://<deviceIp>/YamahaExtendedControl/v1/netusb/getPlayInfo
 ```
